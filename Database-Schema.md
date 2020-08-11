@@ -34,11 +34,13 @@
 | `body`      | text | not null | 
 | `author_id` | integer    |    not null, indexed, foreign key |
 | `wall_owner_id` | integer    |    not null, indexed, foreign key |
+| `liker_id` | integer    |    not null, indexed, foreign key |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime   |    not null |
 
 * `author_id` and `wall_owner_id` references users
-* index on `author_id` and `wall_owner_id`
+* `liker_id` references likes
+* index on `author_id`, `wall_owner_id` and `liker_id` 
 
 ## `comments` 
 | **column name**        | **data type**          | **details**  |

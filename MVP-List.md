@@ -16,8 +16,9 @@
     * User can edit existing posts
 ## 6. Comments (08/27/20, 1 day) 
     * Users can comment on posts
-## 7. Likes (08/28/20, 1 days) 
+## 7. Production README (08/28/20, 0.5 day)
+## 8. Likes (08/29/20, 1 day) 
     * Users can 'like' posts
     * The like count is displayed for each post 
-## 8. Search Users 
+## 9. Search Users (08/30/20, 1 day) 
     * Users can search for other users through their username to see that user's profile

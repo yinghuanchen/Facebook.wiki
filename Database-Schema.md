@@ -32,13 +32,13 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key | 
 | `body`      | text | not null | 
-| `poster_id` | integer    |    not null, indexed, foreign key |
+| `author_id` | integer    |    not null, indexed, foreign key |
 | `wall_owner_id` | integer    |    not null, indexed, foreign key |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime   |    not null |
 
-* `poster_id` and `wall_owner_id` references users
-* index on `poster_id` and `wall_owner_id`
+* `author_id` and `wall_owner_id` references users
+* index on `author_id` and `wall_owner_id`
 
 ## `comments` 
 | **column name**        | **data type**          | **details**  |

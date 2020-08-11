@@ -4,17 +4,20 @@
     * Users can use a demo login to try the site  
     * Users can't use certain features without logging in (creating posts, comments and likes)
     * The sign-up page should be styled adequately 
-## 3. Posts (08/20/20, 2 days)  
-    * Logged in users can create new posts
-    * Logged in users can edit existing posts
-    * Logged in users can view a list of posts 
-## 4. Likes (08/24/20, 2 days) 
-    * Logged in users can 'like' posts
-    * The like count is displayed for each post 
-## 5. Comments (08/26/20, 1 day) 
-    * Logged in users can comment on posts
-## 6. Dashboard and Profile (08/27/20, 1 day) 
-    * Users have a dashboard of other user's posts  
+## 3. Friending  (08/20/20, 1 day)  
+    * User can add other users as friends 
+    * User can delete friends 
+## 4. News Feed and Profile (08/21/20, 2 day) 
+    * Users have a News Feed 
     * Users have a public profile of their own posts 
-## 7. Search Users (08/28/20, 1 day) 
+## 5. Posts (08/25/20, 2 days)  
+    * Users can create new posts on their own wall 
+    * Users can post on their friends' walls 
+    * User can edit existing posts
+## 6. Comments (08/27/20, 1 day) 
+    * Users can comment on posts
+## 7. Likes (08/28/20, 1 days) 
+    * Users can 'like' posts
+    * The like count is displayed for each post 
+## 8. Search Users 
     * Users can search for other users through their username to see that user's profile

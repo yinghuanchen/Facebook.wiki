@@ -31,12 +31,13 @@
 | **column name**        | **data type**          | **details**  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key | 
-| `user_id` | integer    |    not null, indexed, foreign key |
+| `user_id` | integer    |    not null, indexed, unique, foreign key |
 | `post_id` | integer    |    not null, indexed, foreign key |
 
 * `user_id` references users 
 * `post_id` references posts 
-* index on `user_id` and `post_id` 
+* index on `user_id`, unique: true
+* index on `post_id` 
 
 ## `posts` 
 | **column name**        | **data type**          | **details**  |

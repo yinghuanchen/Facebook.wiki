@@ -17,7 +17,7 @@
 * Users can comment on posts
 ## 7. Production README (08/28/20, 0.5 day)
 
-Bonus: 
+# Bonus: 
 ## 8. Likes 
 * Users can 'like' posts
 * The like count is displayed for each post 

@@ -6,7 +6,7 @@
         id: 1,
         username: "Emily Chen", 
         email: "123@appacademy.io", 
-        gender: "F"
+        gender: "F",
         authoredPostIds: [1, 3],
         authoredCommentsIds: [2],
         likedPostIds: [2],       
@@ -15,7 +15,7 @@
         id: 2,
         username: "Mandy Chang",
         email: "mandy@gmail.com", 
-        gender: "F"
+        gender: "F",
         authoredPostIds: [2],
         authoredCommentsIds: [1],
         likedPostIds: [1,3], 

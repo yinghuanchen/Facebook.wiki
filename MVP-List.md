@@ -1,6 +1,6 @@
 ## 1. Hosting on Heroku (08/17/20) 
 ## 2. User Auth (08/18/20, 2 days)  
-    * Users can sign up, sign in, log out 
+* Users can sign up, sign in, log out 
     * Users can use a demo login to try the site  
     * Users can't use certain features without logging in (creating posts, comments and likes)
 ## 3. Friending  (08/20/20, 1 day)  

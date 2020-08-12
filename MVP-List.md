@@ -3,7 +3,6 @@
     * Users can sign up, sign in, log out 
     * Users can use a demo login to try the site  
     * Users can't use certain features without logging in (creating posts, comments and likes)
-    * The sign-up page should be styled adequately 
 ## 3. Friending  (08/20/20, 1 day)  
     * User can add other users as friends 
     * User can delete friends 
@@ -17,8 +16,10 @@
 ## 6. Comments (08/27/20, 1 day) 
     * Users can comment on posts
 ## 7. Production README (08/28/20, 0.5 day)
-## 8. Likes (08/29/20, 1 day) 
+
+Bonus: 
+## 8. Likes 
     * Users can 'like' posts
     * The like count is displayed for each post 
-## 9. Search Users (08/30/20, 1 day) 
+## 9. Search Users 
     * Users can search for other users through their username to see that user's profile

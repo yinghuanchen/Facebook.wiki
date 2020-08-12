@@ -14,6 +14,8 @@
       2: {
         id: 2,
         username: "Mandy Chang",
+        email: "mandy@gmail.com", 
+        gender: "F"
         authoredPostIds: [2],
         authoredCommentsIds: [1],
         likedPostIds: [1,3], 

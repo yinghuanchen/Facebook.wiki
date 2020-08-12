@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true` 
 
-## `user_relationships` 
+## `friends` 
 | **column name**        | **data type**          | **details**  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
@@ -27,20 +27,32 @@
 * Ensure `user_first_id < user_second_id` to make each relationship unique 
 * index on [:user_first_id, :user_second_id], unique: true
 
+## `walls` 
+| **column name**        | **data type**          | **details**  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key | 
+| `user_id` | integer    |    not null, indexed, foreign key |
+| `post_id` | integer    |    not null, indexed, foreign key |
+
+* `user_id` references users 
+* `post_id` references posts 
+* index on `user_id` and `post_id` 
+
 ## `posts` 
 | **column name**        | **data type**          | **details**  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key | 
 | `body`      | text | not null | 
 | `author_id` | integer    |    not null, indexed, foreign key |
-| `wall_owner_id` | integer    |    not null, indexed, foreign key |
+| `wall_id` | integer    |    not null, indexed, foreign key |
 | `liker_id` | integer    |    not null, indexed, foreign key |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime   |    not null |
 
-* `author_id` and `wall_owner_id` references users
+* `author_id` references users
+* `wall_id` references walls 
 * `liker_id` references likes
-* index on `author_id`, `wall_owner_id` and `liker_id` 
+* index on `author_id`, `wall_id` and `liker_id` 
 
 ## `comments` 
 | **column name**        | **data type**          | **details**  |

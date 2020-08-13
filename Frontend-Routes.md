@@ -7,8 +7,8 @@ Components are organized as follow:
 
 The following frontend routes, defined in `App`, will render the components between `NavSideBar` and `Footer`  
  * `/`
-        * Login Form (Session Form)
-        * Sign up Form (Session Form) 
+     * Login Form (Session Form)
+     * Sign up Form (Session Form) 
 * `/newsfeed` 
      * Post Form 
      * Post Index 

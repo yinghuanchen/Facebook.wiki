@@ -4,3 +4,4 @@ Welcome to the Facebook wiki!
  * [MVP List](https://github.com/yinghuanchen/Facebook/wiki/MVP-List)
  * [Database Schema](https://github.com/yinghuanchen/Facebook/wiki/Database-Schema)
  * [State Shape](https://github.com/yinghuanchen/Facebook/wiki/State-Shape)
+ * [Frontend Route] (https://github.com/yinghuanchen/Facebook/wiki/Frontend-Routes)

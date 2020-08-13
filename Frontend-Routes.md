@@ -16,6 +16,7 @@ The following frontend routes, defined in `App`, will render the components betw
          * Comment Form
 * `users/:userId`
      * User's Profile Form  
+     * Friend Form 
      * Post Form 
      * Post Index 
          * Comment Index

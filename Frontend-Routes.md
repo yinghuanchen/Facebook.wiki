@@ -11,10 +11,10 @@ The following frontend routes, defined in `App`, will render the components betw
         * Login form
         * Sign up form 
 * `/newsfeed` 
+     * Post Form 
      * Post Index 
          * Comment Index
          * Comment Form 
-     * Post Form 
 * `users/:userId`
      * User's Profile Form  
      * 

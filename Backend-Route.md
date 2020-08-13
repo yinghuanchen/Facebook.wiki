@@ -9,9 +9,6 @@
    * `session` 
       * `POST /api/session` - Log in 
       * `DELETE /api/session` - Log out 
-   * `friend_request`
-      * `POST /api/friend_requests/:requester_id/:requestee_id` - make a friend request 
-      * `DELETE /api/friend_requests/:requester_id/:requestee_id` - cancel a friend request
    * `friends` 
       * `POST /api/friends/:user_first_id/:user_second_id` - friends another user 
       * `DELETE /api/friends/:user_first_id/:user_second_id` - unfriends another user 	
